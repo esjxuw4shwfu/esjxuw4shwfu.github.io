@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小鲜肉吃小鲜肉的大logo_鲜肉品牌形象设计_大logo视觉解决方案</title>
+<meta name="description" content="小鲜肉吃小鲜肉的大logo品牌官网，专注鲜肉餐饮品牌的大logo设计、视觉识别与门店落地，提供从命名到招牌的一站式形象方案。">
+<meta name="keywords" content="小鲜肉吃小鲜肉的大logo,鲜肉品牌logo设计,大logo视觉,餐饮品牌形象">
+<meta property="og:title" content="小鲜肉吃小鲜肉的大logo_鲜肉品牌形象设计_大logo视觉解决方案">
+<meta property="og:description" content="小鲜肉吃小鲜肉的大logo，把一块鲜肉做成让人过目不忘的巨型标识。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.xiaoxianrou-dalogo.cn/">
+<style>
+:root{
+  --brand:#e2452f;
+  --brand-deep:#b32d1c;
+  --brand-soft:#ffe9e2;
+  --ink:#1d2328;
+  --ink-2:#3c464e;
+  --ink-3:#6a757d;
+  --line:#e3e8ec;
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --gold:#c98a2b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,32,45,.08);
+  --shadow-lg:0 18px 48px rgba(19,32,45,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.5px;
+  font-size:clamp(1rem,2.4vw,1.22rem);color:var(--brand-deep);
+}
+.logo-mark{
+  width:42px;height:42px;flex:0 0 auto;border-radius:12px;
+  background:linear-gradient(140deg,var(--brand),#ff7a52 60%,var(--gold));
+  color:#fff;display:grid;place-items:center;font-size:.78rem;line-height:1.1;text-align:center;
+  font-weight:800;box-shadow:0 6px 18px rgba(226,69,47,.35);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;font-size:1.2rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;align-items:center}
+.nav a{
+  padding:.5rem .78rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(226,69,47,.16),transparent 60%),
+    radial-gradient(700px 380px at 8% 108%,rgba(201,138,43,.16),transparent 60%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.35rem .8rem;border-radius:999px;
+  margin-bottom:1rem;border:1px solid #ffd3c8;
+}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.85rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;
+  background:linear-gradient(90deg,rgba(226,69,47,.22),rgba(201,138,43,.22));z-index:-1;border-radius:4px;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.08rem);color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.4rem;border-radius:12px;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(226,69,47,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 14px 30px rgba(179,45,28,.32)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);border:6px solid #fff}
+.badge-float{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;font-size:.86rem;font-weight:700;
+  border:1px solid var(--line);
+}
+.badge-float .dot{width:10px;height:10px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 4px rgba(46,204,113,.18)}
+
+/* section base */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:70ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head .tag{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:1px}
+.section-head h2{font-size:clamp(1.35rem,3vw,2rem);margin-top:.3rem}
+.section-head p{color:var(--ink-3);font-size:1rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.about-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.about-list li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-deep);font-size:.78rem;display:grid;place-items:center;font-weight:800;margin-top:.25rem;
+}
+
+/* filters + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.4rem .95rem;border-radius:999px;
+  font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{position:relative;flex:0 0 auto}
+.search-box input{
+  width:min(280px,72vw);padding:.6rem .9rem .6rem 2.2rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;color:var(--ink);background:#fff;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(226,69,47,.12);outline:none}
+.search-box .ico{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.85rem}
+.result-hint{font-size:.85rem;color:var(--ink-3);margin-bottom:1rem}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:clamp(1rem,2.4vw,1.5rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#ffcfc4}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef2f5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-media .chip{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,35,40,.82);color:#fff;
+  font-size:.74rem;padding:.25rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.4rem}
+.card-body p{font-size:.9rem;color:var(--ink-3);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;gap:.5rem}
+.actions{display:flex;gap:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .65rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.saved{background:var(--gold);border-color:var(--gold);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.9rem;font-weight:800;color:var(--brand-soft);display:block;line-height:1;
+  margin-bottom:.5rem;letter-spacing:-1px;
+}
+.step h3{font-size:1.02rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-3);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .chev{transition:transform .25s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:transform .25s,box-shadow .25s}
+.news-item:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:var(--brand);font-weight:700}
+.news-item h3{font-size:1rem;margin:.45rem 0 .35rem}
+.news-item p{font-size:.9rem;color:var(--ink-3);margin:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--ink) 0%,#2a333b 55%,var(--brand-deep) 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,3vw,1.9rem)}
+.cta p{color:#d5dde3;max-width:60ch;margin:0 auto 1.4rem}
+.cta .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-deep);border-color:#fff}
+
+/* footer */
+.site-footer{background:#fff;border-top:1px solid var(--line);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-grid h4{font-size:.95rem;margin-bottom:.7rem}
+.footer-grid ul{list-style:none;padding:0;display:grid;gap:.42rem;font-size:.88rem;color:var(--ink-3)}
+.footer-grid a:hover{color:var(--brand)}
+.footer-desc{font-size:.9rem;color:var(--ink-3);max-width:34ch}
+.copyright{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-3);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(226,69,47,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.72rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  box-shadow:var(--shadow-lg);max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,25,32,.55);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:1.2rem;z-index:100;opacity:0;pointer-events:none;
+  transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(560px,94vw);
+  box-shadow:var(--shadow-lg);transform:translateY(14px);transition:transform .25s;
+}
+.modal-mask.show .modal{transform:none}
+.modal h3{margin-bottom:.5rem;font-size:1.15rem}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-field{display:grid;gap:.4rem;margin-top:.6rem}
+.modal-field label{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.modal-field input,.modal-field textarea{
+  width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;color:var(--ink);resize:vertical;
+}
+.modal-field input:focus,.modal-field textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(226,69,47,.12)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%}
+  .hero-stats{gap:1rem}
+  .badge-float{left:auto;right:8px;bottom:-12px}
+  .footer-grid{grid-template-columns:1fr}
+  .copyright{flex-direction:column}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .stat strong{font-size:1.3rem}
+  .cards{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小鲜肉吃小鲜肉的大logo 首页">
+      <span class="logo-mark">鲜肉<br>大LOGO</span>
+      <span>小鲜肉吃小鲜肉的大logo</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="nav-link">品牌故事</a>
+      <a href="#cases" class="nav-link">形象案例</a>
+      <a href="#process" class="nav-link">服务流程</a>
+      <a href="#news" class="nav-link">品牌动态</a>
+      <a href="#faq" class="nav-link">常见问题</a>
+      <a href="#contact" class="nav-link">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ 鲜肉品牌视觉 · 巨幅标识系统</span>
+        <h1>小鲜肉吃小鲜肉的大logo，让招牌<em>比肉更香</em></h1>
+        <p class="lead">我们只做一件事：把「小鲜肉吃小鲜肉的大logo」做成一条街上最醒目的视觉符号。从品牌命名、字体定制到门店巨幅标识落地，用统一的视觉语言讲清一块好肉的分量与温度，让顾客在三十米外就认出你。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看形象案例</a>
+          <a class="btn btn-ghost" href="#contact">预约品牌诊断</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>168+</strong><span>鲜肉品牌形象交付</span></div>
+          <div class="stat"><strong>32城</strong><span>门店标识落地城市</span></div>
+          <div class="stat"><strong>45天</strong><span>平均完整交付周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="鲜肉餐饮品牌巨幅招牌与红色大logo视觉呈现" width="900" height="640" loading="eager">
+        <figcaption class="badge-float"><span class="dot" aria-hidden="true"></span>标识方案已交付 · 支持定制</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="about-grid">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=80" alt="小鲜肉吃小鲜肉的大logo品牌色彩与字体设计稿展示" width="900" height="620" loading="lazy">
+        </figure>
+        <div>
+          <div class="section-head">
+            <span class="tag">关于小鲜肉吃小鲜肉的大logo</span>
+            <h2>把一块鲜肉，做成一个巨大的问号与惊叹号</h2>
+            <p>「小鲜肉吃小鲜肉的大logo」不是一句玩笑，而是一门关于对比的视觉生意：新鲜、年轻、直白与厚重、醒目、可辨识，必须在同一枚标识上握手言和。我们用一个足够大的轮廓解决远距离识别，用足够细腻的笔画解决近距离信任。</p>
+          </div>
+          <ul class="about-list">
+            <li>品牌命名与口号梳理，让「小鲜肉吃小鲜肉的大logo」一句话说清品牌立场。</li>
+            <li>定制字形与图形符号，主标识、横版组合、竖版招牌三种规格同步输出。</li>
+            <li>巨幅标识材质方案：灯箱布、亚克力发光字、铝塑冲孔板，按门头尺寸匹配。</li>
+            <li>门店应用全包：门头、菜单、包装、员工围裙、外卖封签一起视觉化。</li>
+            <li>交付源文件、施工图与色值规范，供应商拿去就能做，不需要二次解释。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">形象案例库</span>
+        <h2>小鲜肉吃小鲜肉的大logo · 可筛选的形象案例</h2>
+        <p>按场景标签或关键词筛选，查看不同业态下「大logo」的落地方式。点击卡片上的按钮可以收藏喜欢的方案，也可以为它点赞。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="案例标签筛选">
+          <button class="tag-btn active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="社区店">社区店</button>
+          <button class="tag-btn" data-tag="商圈店">商圈店</button>
+          <button class="tag-btn" data-tag="火锅">火锅</button>
+          <button class="tag-btn" data-tag="烤肉">烤肉</button>
+          <button class="tag-btn" data-tag="轻食">轻食</button>
+        </div>
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索案例名称或标签" aria-label="搜索案例">
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前展示全部 6 个案例</p>
+
+      <div class="cards" id="caseGrid">
+
+        <article class="card" data-tag="社区店 烤肉" data-name="街角炙烤 社区巨幅招牌">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1607013251379-e6eecfffe234?auto=format&fit=crop&w=800&q=80" alt="街角炙烤社区店的小鲜肉吃小鲜肉的大logo红色发光字招牌" width="800" height="500" loading="lazy">
+            <span class="chip">社区店 · 烤肉</span>
+          </div>
+          <div class="card-body">
+            <h3>街角炙烤 · 2.8米巨幅门头</h3>
+            <p>老旧街区门头改造，用一枚直径2.8米的红色圆形大logo压住整面墙，夜间发光字在五十米外即可辨识，开街三个月客流提升明显。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="act like" data-like="132" aria-label="点赞">👍 <span>132</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="商圈店 火锅" data-name="鲜切一锅 商圈灯箱方案">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80" alt="商圈火锅店的小鲜肉吃小鲜肉的大logo灯箱与橱窗视觉" width="800" height="500" loading="lazy">
+            <span class="chip">商圈店 · 火锅</span>
+          </div>
+          <div class="card-body">
+            <h3>鲜切一锅 · 橱窗视觉系统</h3>
+            <p>面对商场二层玻璃幕墙，采用双面透光贴膜与大logo叠印，白天简洁、夜晚通透，把「鲜切」二字做成可被拍照的视觉焦点。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="act like" data-like="98" aria-label="点赞">👍 <span>98</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社区店 轻食" data-name="白盘轻食 简洁大logo">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="白盘轻食社区店的小鲜肉吃小鲜肉的大logo极简招牌设计" width="800" height="500" loading="lazy">
+            <span class="chip">社区店 · 轻食</span>
+          </div>
+          <div class="card-body">
+            <h3>白盘轻食 · 极简立体字</h3>
+            <p>浅色墙面配白色亚克力立体大logo，靠阴影与厚度塑形，克制却依然醒目，适合主打干净、低负担的鲜肉轻食工坊。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="act like" data-like="76" aria-label="点赞">👍 <span>76</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="商圈店 烤肉" data-name="炭火研究所 转角双面识别">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="炭火研究所烤肉店转角双面小鲜肉吃小鲜肉的大logo标识" width="800" height="500" loading="lazy">
+            <span class="chip">商圈店 · 烤肉</span>
+          </div>
+          <div class="card-body">
+            <h3>炭火研究所 · 转角双面识别</h3>
+            <p>园区转角铺面，做了一体化转角包边与双面大logo，两向人流都能看到完整符号，解决转角店铺「只能看见一半」的老问题。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="act like" data-like="145" aria-label="点赞">👍 <span>145</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="火锅 社区店" data-name="老灶鲜切 暖色夜景">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=80" alt="老灶鲜切火锅店暖色夜景小鲜肉吃小鲜肉的大logo发光招牌" width="800" height="500" loading="lazy">
+            <span class="chip">火锅 · 社区店</span>
+          </div>
+          <div class="card-body">
+            <h3>老灶鲜切 · 暖色夜景方案</h3>
+            <p>红金撞色与暖白背光组合，把「鲜」的温度做进灯光里。夜晚的招牌像一口正在沸腾的锅，是这条街最容易被记住的门头。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="act like" data-like="119" aria-label="点赞">👍 <span>119</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="轻食 商圈店" data-name="刀工实验室 包装延展">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" alt="刀工实验室轻食店的小鲜肉吃小鲜肉的大logo外卖包装延展" width="800" height="500" loading="lazy">
+            <span class="chip">轻食 · 商圈店</span>
+          </div>
+          <div class="card-body">
+            <h3>刀工实验室 · 包装延展</h3>
+            <p>把大logo缩小到封签与餐盒同样成立：主符号做印章式处理，配合切肉刀的负形插画，拆开外卖的第一眼就是品牌记忆点。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="act like" data-like="88" aria-label="点赞">👍 <span>88</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">服务流程</span>
+        <h2>从一句口号，到一面让人停步的招牌</h2>
+        <p>小鲜肉吃小鲜肉的大logo坚持「先定策略、再定形、最后定材质」的顺序，避免把标识做成一次性装饰。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>品牌诊断</h3>
+          <p>走访门店与竞品，梳理客群、价格带与语言习惯，确定大logo要解决的真实问题。</p>
+        </div>
+        <div class="step">
+          <h3>符号提炼</h3>
+          <p>从鲜肉纹理、刀工与手写感中提取可缩放的图形母题，形成主标识雏形。</p>
+        </div>
+        <div class="step">
+          <h3>字形定制</h3>
+          <p>为品牌名重做骨架与笔画比例，保证小到餐盒、大到门头都清晰可读。</p>
+        </div>
+        <div class="step">
+          <h3>规范落地</h3>
+          <p>输出色值、间距、最小尺寸与禁用规则，让门店与供应商有据可依。</p>
+        </div>
+        <div class="step">
+          <h3>工程实施</h3>
+          <p>结合门头尺寸核算发光字排布与走线，现场跟单至通电验收。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">品牌动态</span>
+        <h2>与鲜肉餐饮形象相关的最新观察</h2>
+        <p>我们把项目里反复出现的经验整理成短文，帮助餐饮老板在动工之前少走弯路。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>为什么鲜肉门店的门头要「大」得有道理</h3>
+          <p>标识越大不代表越好，关键是识别距离与铺面宽度的比例。我们给出三类常见面宽的推荐尺寸区间。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026-11-12</time>
+          <h3>红色之外，鲜肉品牌还能用什么主色</h3>
+          <p>红代表肉与食欲，但街区里红色门头密度过高时，墨绿、深棕与暖白的组合往往更容易被记住。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>发光字的三种做法与维护成本对比</h3>
+          <p>亚克力通体发光、吸塑字与冲孔字各有取舍，本文用三个实际门店案例说明维护频率差异。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-15">2026-10-15</time>
+          <h3>小鲜肉吃小鲜肉的大logo在短视频里的裁切规则</h3>
+          <p>竖屏内容会裁掉门店两侧，因此主标识需要一个「安全区」，保证中心构图仍然完整可辨。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于大logo，你可能想问的几件事</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小鲜肉吃小鲜肉的大logo，尺寸到底做多大合适？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>通常以门头宽度的 40%～60% 作为主符号宽度，并保证在街道对面人行道仍能读清。铺面宽 4 米以内建议主符号不超过 1.8 米，宽 6 米以上可放大到 2.5 至 3 米，同时留出与招牌边框的呼吸空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完整品牌形象设计一般需要多久？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>标准流程约 45 天：诊断与策略 7 天，符号与字形 14 天，规范整理 7 天，工程图与材质确认 7 天，施工跟单按现场进度。若只需门头标识单一模块，可压缩至 20 天左右。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">交付的文件包含哪些内容？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>包含矢量源文件、主标识与组合标识、色彩与字体规范、门头施工图、包装延展模板以及供应商用图清单。文件按图层整理，广告公司可直接对接制作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">已经在营业的门店，能只改标识吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。我们会先做门头尺寸测绘，评估原有结构与电源条件，再输出不破坏现有立面的替换方案，尽量减少停业时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不同城市的门店如何保证视觉一致？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>依靠规范手册里的色值、比例与最小尺寸三组硬指标，加上不同材质对应的实拍样张，让各地广告公司按同一份标准施工，避免出现同一品牌多种红色的情况。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>准备把「小鲜肉吃小鲜肉的大logo」挂上门头了吗？</h2>
+        <p>告诉我们铺面尺寸、业态与开业时间，我们会给出一份可执行的标识建议。提交表单后，我们会整理一份初步尺寸与材质方案供你参考。</p>
+        <div style="display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openApply">提交门店信息</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>小鲜肉吃小鲜肉的大logo</h4>
+        <p class="footer-desc">面向鲜肉餐饮门店的品牌形象与巨幅标识服务，覆盖命名、符号、字形、门头与包装延展。</p>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li><a href="#cases">鲜肉品牌logo设计</a></li>
+          <li><a href="#process">门头标识工程</a></li>
+          <li><a href="#about">视觉规范手册</a></li>
+          <li><a href="#contact">包装与封签延展</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#cases">形象案例</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <ul>
+          <li>咨询邮箱：hello@xiaoxianrou-dalogo.cn</li>
+          <li>服务时间：周一至周六 09:30–18:30</li>
+          <li>落地城市：上海 · 杭州 · 成都 · 深圳</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 小鲜肉吃小鲜肉的大logo · 鲜肉品牌大logo视觉解决方案</span>
+      <span>关键词：小鲜肉吃小鲜肉的大logo · 鲜肉品牌logo设计 · 大logo视觉</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交门店信息</h3>
+    <p>填写以下信息，我们会据此整理门头尺寸与材质建议。</p>
+    <form id="applyForm">
+      <div class="modal-field">
+        <label for="shopName">门店名称</label>
+        <input id="shopName" name="shopName" type="text" placeholder="例如：街角炙烤（城南店）" required>
+      </div>
+      <div class="modal-field">
+        <label for="shopSize">门头宽度（米）</label>
+        <input id="shopSize" name="shopSize" type="text" placeholder="例如：5.2" required>
+      </div>
+      <div class="modal-field">
+        <label for="shopNote">补充说明</label>
+        <textarea id="shopNote" name="shopNote" rows="3" placeholder="业态、开业时间、是否已有旧招牌"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="closeApply">取消</button>
+        <button type="submit" class="btn btn-primary">提交信息</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"小鲜肉吃小鲜肉的大logo",
+  "alternateName":"鲜肉大三鲜品牌视觉",
+  "url":"https://www.xiaoxianrou-dalogo.cn/",
+  "description":"专注鲜肉餐饮品牌的大logo设计与巨幅标识落地，提供品牌命名、符号提炼、门头工程与包装延展服务。",
+  "email":"hello@xiaoxianrou-dalogo.cn",
+  "areaServed":["上海","杭州","成都","深圳"],
+  "knowsAbout":["鲜肉品牌logo设计","大logo视觉","餐饮品牌形象","门头标识工程"],
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小鲜肉吃小鲜肉的大logo",
+  "url":"https://www.xiaoxianrou-dalogo.cn/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiaoxianrou-dalogo.cn/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var y = window.scrollY + 120;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例筛选 + 搜索 */
+  var grid = document.getElementById('caseGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var tagBar = document.getElementById('tagBar');
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '没有匹配的案例，换个关键词或清空筛选试试。';
+
+  var state = { tag: '全部', q: '' };
+
+  function applyFilter(){
+    var q = state.q.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = state.tag === '全部' || tag.indexOf(state.tag) > -1;
+      var qOk = q === '' || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyEl.parentNode) grid.appendChild(emptyEl);
+    } else if(emptyEl.parentNode){
+      emptyEl.parentNode.removeChild(emptyEl);
+    }
+    resultHint.textContent = '当前展示 ' + visible + ' 个案例' + (state.tag !== '全部' ? ' · 标签：' + state.tag : '') + (q ? ' · 关键词：' + state.q.trim() : '');
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'), function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    state.tag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      state.q = searchInput.value;
+      applyFilter();
+    }, 150);
+  });
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var num = parseInt(likeBtn.getAttribute('data-like'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      num = liked ? num + 1 : num - 1;
+      likeBtn.setAttribute('data-like', num);
+      likeBtn.querySelector('span').textContent = num;
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该形象方案' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 手风琴 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.contains('open');
+    Array.prototype.forEach.call(this.querySelectorAll('.faq-item'), function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!open){
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 投稿/预约弹窗 */
+  var modal = document.getElementById('applyModal');
+  var openApply = document.getElementById('openApply');
+  var closeApply = document.getElementById('closeApply');
+  var applyForm = document.getElementById('applyForm');
+
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('shopName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  openApply.addEventListener('click', openModal);
+  closeApply.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  applyForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('shopName').value.trim();
+    var size = document.getElementById('shopSize').value.trim();
+    closeModal();
+    applyForm.reset();
+    showToast('已收到「' + (name || '门店') + '」的信息，门头约 ' + (size || '待补') + ' 米，我们会尽快整理建议');
+  });
+
+})();
+</script>
+</body>
+</html>
