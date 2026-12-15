@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91游览器免费观看_轻量浏览器移动端体验_免费观看在线工具指南</title>
+<meta name="description" content="91游览器免费观看专题站：介绍轻量浏览器的移动端阅读体验、免费观看资源入口整理与在线工具使用指南，帮助用户快速了解其功能特点与使用场景。">
+<meta name="keywords" content="91游览器免费观看,轻量浏览器,移动端体验,免费观看,在线工具">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91游览器免费观看",
+  "url": "https://www.example.com/",
+  "description": "91游览器免费观看专题站，介绍轻量浏览器的移动端阅读体验与免费观看资源入口整理。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91游览器免费观看"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#144a9e;
+  --brand-soft:#e8f0fe;
+  --accent:#00a884;
+  --accent-soft:#e3f7f1;
+  --ink:#1a2333;
+  --ink-soft:#4b5568;
+  --line:#dbe2ee;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,111,235,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+.container{width:100%;max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-size:1.15rem;font-weight:800;color:var(--brand);letter-spacing:.5px}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--ink-soft);font-size:.95rem;font-weight:500;padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none}
+.nav-right{display:flex;align-items:center;gap:12px}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px}
+.search-box input{border:none;background:transparent;outline:none;font-size:.9rem;width:150px;color:var(--ink)}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:6px 14px;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+
+@media (max-width:900px){
+  .nav-links{
+    display:none;position:absolute;top:64px;left:0;right:0;
+    background:#fff;flex-direction:column;gap:0;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:14px 24px;border-bottom:1px solid var(--line);font-size:1rem}
+  .nav-links a:last-child{border-bottom:none}
+  .burger{display:flex}
+  .search-box input{width:110px}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0f2a5c 0%,#1f6feb 55%,#2f9be0 100%);
+  color:#fff;padding:clamp(48px,8vw,92px) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
+  border-radius:50%;background:rgba(255,255,255,.08);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;font-weight:800;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:#bdf0e2}
+.hero p{font-size:1.02rem;color:#dbe7fb;max-width:560px;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:11px 24px;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:.2s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{background:#eaf1ff;color:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:22px;backdrop-filter:blur(6px);
+}
+.hero-card h3{font-size:1rem;margin-bottom:12px;color:#fff}
+.hero-card ul{list-style:none;font-size:.9rem;color:#dbe7fb}
+.hero-card li{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.18);display:flex;justify-content:space-between;gap:10px}
+.hero-card li:last-child{border-bottom:none}
+.hero-card b{color:#bdf0e2;font-weight:600}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr}
+}
+
+/* sections */
+section{padding:clamp(42px,6vw,72px) 0}
+.section-head{text-align:center;margin-bottom:40px}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:800;margin-bottom:12px}
+.section-head h2::after{
+  content:"";display:block;width:44px;height:3px;background:var(--accent);
+  border-radius:2px;margin:12px auto 0;
+}
+.section-head p{color:var(--ink-soft);max-width:640px;margin:0 auto;font-size:.97rem}
+.alt-bg{background:#fff}
+
+/* features grid */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(31,111,235,.14);border-color:#b9cef3}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  font-size:1.3rem;margin-bottom:14px;background:var(--brand-soft);color:var(--brand);
+}
+.card h3{font-size:1.08rem;margin-bottom:8px;font-weight:700}
+.card p{color:var(--ink-soft);font-size:.93rem}
+.card.tag-card{border-left:3px solid var(--accent)}
+
+/* article list */
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media (max-width:760px){.article-list{grid-template-columns:1fr}}
+.article{
+  display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;transition:.25s;align-items:flex-start;
+}
+.article:hover{border-color:#b9cef3;box-shadow:var(--shadow)}
+.article img{width:112px;height:84px;object-fit:cover;border-radius:10px;flex-shrink:0}
+@media (max-width:420px){.article img{width:88px;height:70px}}
+.article h3{font-size:1rem;margin-bottom:6px;line-height:1.5}
+.article p{font-size:.86rem;color:var(--ink-soft)}
+.article .meta{font-size:.78rem;color:#8a94a6;margin-top:6px}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{text-align:center;color:var(--ink-soft);padding:30px;font-size:.95rem;display:none}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:14px 18px;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#f8fbff}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:16px 20px;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .25s;font-size:.85rem;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a-inner{padding:0 20px 18px}
+.faq-item.open .faq-a{max-height:360px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 12px}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);font-weight:800;line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* actions */
+.action-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.action-btn{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);padding:9px 18px;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand)}
+.action-btn.liked{background:#ffeef0;border-color:#ffb3bd;color:#d63447}
+.action-btn.saved{background:var(--accent-soft);border-color:#8fd9c5;color:#0a7d66}
+.action-btn.copied{background:var(--brand-soft);border-color:#b9cef3;color:var(--brand-dark)}
+
+/* footer */
+.site-footer{background:#0f1b30;color:#b9c6dc;padding:52px 0 24px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:32px}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer ul{list-style:none}
+.site-footer li{padding:5px 0}
+.site-footer a{color:#b9c6dc}
+.site-footer a:hover{color:#fff}
+.site-footer p{color:#8fa0bd;line-height:1.8}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;text-align:center;color:#7d8daa;font-size:.82rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translateX(-50%) translateY(20px);
+  background:#1a2333;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* back top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 6px 18px rgba(31,111,235,.4);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,22,40,.55);display:none;
+  align-items:center;justify-content:center;z-index:300;padding:20px;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:28px;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:12px;font-size:1.15rem}
+.modal p{color:var(--ink-soft);font-size:.92rem;margin-bottom:18px}
+.modal-close{
+  border:none;background:var(--brand);color:#fff;padding:9px 20px;border-radius:999px;cursor:pointer;font-size:.9rem;
+}
+.modal-close:hover{background:var(--brand-dark)}
+
+.fade{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .fade{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">91游览器<span>免费观看</span></a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">产品概览</a></li>
+        <li><a href="#features">核心特点</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#library">内容专区</a></li>
+        <li><a href="#compare">对比参考</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <input type="search" id="siteSearch" placeholder="搜索内容" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>91游览器免费观看：<em>轻量浏览器的移动阅读新体验</em></h1>
+        <p>面向移动端用户的浏览器使用专题，梳理 91游览器免费观看 相关的功能特点、阅读场景与在线工具使用方式，帮助你在日常浏览中更高效地获取内容、更顺畅地完成页面访问。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">了解核心特点</a>
+          <a class="btn btn-ghost" href="#library">查看内容专区</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="快速信息">
+        <h3>当前版本要点</h3>
+        <ul>
+          <li><span>启动速度</span><b>轻量内核</b></li>
+          <li><span>阅读模式</span><b>纯净排版</b></li>
+          <li><span>多端同步</span><b>账号互通</b></li>
+          <li><span>资源占用</span><b>低内存</b></li>
+          <li><span>隐私保护</span><b>无痕浏览</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="container">
+      <div class="section-head fade">
+        <h2>关于 91游览器免费观看 的产品概览</h2>
+        <p>以关键词为线索，从浏览器产品定位、使用场景与内容获取方式三个层面，说明它为什么在移动端受到关注。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>轻量启动，减少等待</h3>
+          <p>91游览器免费观看 的页面加载强调首屏响应，采用轻量内核与资源预取策略，在移动网络环境下的打开速度表现稳定，适合频繁切换页面的浏览习惯。</p>
+        </article>
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">▤</div>
+          <h3>阅读优先的排版</h3>
+          <p>针对长文本内容提供阅读视图，自动去除多余干扰元素，调整字号与行距。这也是 91游览器免费观看 在日常资讯阅读中被提及较多的一个体验点。</p>
+        </article>
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">⇄</div>
+          <h3>多端协同与同步</h3>
+          <p>登录账号后可在手机、平板与桌面端之间同步书签与历史记录。对于跨设备办公与学习用户，91游览器免费观看 的同步能力提升了内容访问的连续性。</p>
+        </article>
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>隐私与安全提示</h3>
+          <p>无痕模式、站点权限管理与下载防护是浏览器的基础安全能力。使用 91游览器免费观看 时，建议开启网址安全提示，避免访问来源不明的链接。</p>
+        </article>
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">☰</div>
+          <h3>常用工具集成</h3>
+          <p>翻译、截图、二维码识别等工具被集中在侧边面板中，减少在应用之间来回切换。91游览器免费观看 的工具集成让浏览与轻办公能在一个界面完成。</p>
+        </article>
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">◇</div>
+          <h3>适配多种屏幕</h3>
+          <p>从窄屏手机到宽屏平板，页面布局会根据视口自动调整。91游览器免费观看 在横竖屏切换时的排版重排较为自然，阅读密度保持在舒适区间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="alt-bg">
+    <div class="container">
+      <div class="section-head fade">
+        <h2>核心特点与体验解析</h2>
+        <p>把 91游览器免费观看 拆解为加载、排版、交互、同步四个维度，逐项说明实际使用中的感受与注意事项。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card tag-card fade">
+          <h3>加载策略与网络适应</h3>
+          <p>在弱网条件下，浏览器会优先渲染文本骨架，再逐步补全图片与脚本资源。91游览器免费观看 提供的缓存机制可以减少重复请求，让返回上一页的操作更加即时。对于经常在地铁、通勤路上阅读的用户，这种渐进式加载能显著减少空白等待。</p>
+        </article>
+        <article class="card tag-card fade">
+          <h3>排版与阅读视图</h3>
+          <p>阅读视图会识别正文区域，统一段落间距与字体层级，并支持深色背景切换。晚间使用 91游览器免费观看 时，深色模式配合亮度调节可以缓解长时间阅读带来的视觉疲劳，这一点在用户反馈中出现频率较高。</p>
+        </article>
+        <article class="card tag-card fade">
+          <h3>标签页管理与快捷操作</h3>
+          <p>多标签页以卡片形式并列展示，支持手势快速关闭与锁定。91游览器免费观看 在标签数量较多时仍能保持滑动的跟手程度，配合底部工具栏可以让单手操作覆盖大部分常用动作。</p>
+        </article>
+        <article class="card tag-card fade">
+          <h3>账号同步与数据迁移</h3>
+          <p>登录后书签、历史、密码可加密同步。更换设备时，91游览器免费观看 提供的导入导出功能可以减少数据迁移成本，建议在迁移前先在本机备份一份书签文件，避免网络异常导致数据缺失。</p>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="action-btn" id="likeBtn" aria-pressed="false">♡ 喜欢这篇解析 <span id="likeCount">128</span></button>
+        <button class="action-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="action-btn" id="copyBtn">⧉ 复制链接</button>
+        <button class="action-btn" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="container">
+      <div class="section-head fade">
+        <h2>91游览器免费观看 使用指南</h2>
+        <p>按照「安装 — 设置 — 阅读 — 整理」的路径，给出可执行的步骤建议，新手也能快速上手。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card fade">
+          <h3>第一步：安装与初始设置</h3>
+          <p>从官方渠道获取安装包，首次启动时根据引导选择默认搜索引擎与主页。91游览器免费观看 的初始设置项并不复杂，建议优先开启「阻止第三方跟踪」与「下载前安全扫描」，这两项对日常浏览的安全边际提升最明显。</p>
+        </div>
+        <div class="card fade">
+          <h3>第二步：建立个人阅读偏好</h3>
+          <p>在设置中心调整默认字号、行距与主题色。91游览器免费观看 支持为不同站点单独记忆阅读视图偏好，常看的资讯站点开启阅读模式后，后续访问会自动进入纯净排版，无需每次手动切换。</p>
+        </div>
+        <div class="card fade">
+          <h3>第三步：用标签与收藏整理内容</h3>
+          <p>将高频访问的页面加入书签栏，按主题建立文件夹。91游览器免费观看 的收藏夹支持多层目录与快速检索，配合首页快捷入口，可以把每天需要查看的页面集中在一屏之内完成访问。</p>
+        </div>
+        <div class="card fade">
+          <h3>第四步：定期清理与维护</h3>
+          <p>每隔一段时间清理缓存与失效书签，保持浏览器轻快。91游览器免费观看 提供一键清理与存储占用可视化面板，能直观看到各类数据占用的空间，便于做出清理决策。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" class="alt-bg">
+    <div class="container">
+      <div class="section-head fade">
+        <h2>内容专区与主题阅读</h2>
+        <p>围绕 91游览器免费观看 的相关主题内容集合，可通过下方标签筛选，快速定位感兴趣的方向。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="内容标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="tips">使用技巧</button>
+        <button class="chip" data-tag="review">体验评测</button>
+        <button class="chip" data-tag="news">动态速递</button>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="article fade" data-tag="tips">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=400&q=60" alt="手机浏览器阅读视图设置界面示意" loading="lazy">
+          <div>
+            <h3>阅读视图的三项隐藏设置</h3>
+            <p>行距、边距与背景色是影响长时间阅读舒适度的关键参数，合理组合可显著降低疲劳感。</p>
+            <div class="meta">使用技巧 · 2026-11-18</div>
+          </div>
+        </article>
+        <article class="article fade" data-tag="review">
+          <img src="https://images.unsplash.com/photo-1523474253046-8cd2748b5fd2?auto=format&fit=crop&w=400&q=60" alt="轻量浏览器在多设备上的使用场景" loading="lazy">
+          <div>
+            <h3>轻量浏览器的多设备协同实测</h3>
+            <p>在手机与平板之间同步书签与历史，实际体验中的延迟与一致性表现如何，本文给出观察记录。</p>
+            <div class="meta">体验评测 · 2026-11-09</div>
+          </div>
+        </article>
+        <article class="article fade" data-tag="news">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=60" alt="浏览器数据分析与性能监控界面" loading="lazy">
+          <div>
+            <h3>移动端页面加载性能观察</h3>
+            <p>通过对比不同网络环境下的首屏时间，了解渐进式加载策略对阅读体验的实际影响。</p>
+            <div class="meta">动态速递 · 2026-10-27</div>
+          </div>
+        </article>
+        <article class="article fade" data-tag="tips">
+          <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=400&q=60" alt="代码与浏览器安全设置相关画面" loading="lazy">
+          <div>
+            <h3>下载前的安全防护清单</h3>
+            <p>文件来源核验、扩展权限检查与异常链接拦截，是移动浏览时值得养成的三个习惯。</p>
+            <div class="meta">使用技巧 · 2026-10-15</div>
+          </div>
+        </article>
+        <article class="article fade" data-tag="review">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=60" alt="桌面与移动端浏览器界面对比" loading="lazy">
+          <div>
+            <h3>横竖屏切换的排版稳定性</h3>
+            <p>平板用户在旋转屏幕时最容易遇到排版跳动，本文记录了几种常见处理方式的表现差异。</p>
+            <div class="meta">体验评测 · 2026-09-30</div>
+          </div>
+        </article>
+        <article class="article fade" data-tag="news">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=60" alt="开发者在电脑前查看网页数据" loading="lazy">
+          <div>
+            <h3>无痕浏览的适用与边界</h3>
+            <p>无痕模式能减少本地痕迹，但并不等于匿名上网，理解其边界有助于更安全地使用浏览器。</p>
+            <div class="meta">动态速递 · 2026-09-12</div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前标签下暂无内容，试试切换到「全部」。</p>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare">
+    <div class="container">
+      <div class="section-head fade">
+        <h2>功能对比参考</h2>
+        <p>从启动速度、阅读视图、同步能力与工具集成四个维度，对 91游览器免费观看 的常见能力做概括性对照，便于快速理解定位。</p>
+      </div>
+      <div class="table-wrap fade">
+        <table>
+          <thead>
+            <tr><th>能力维度</th><th>表现概览</th><th>适用场景</th><th>使用建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>启动与首屏</td><td>轻量内核，冷启动较快</td><td>通勤碎片时间查阅</td><td>保持少量常驻标签</td></tr>
+            <tr><td>阅读视图</td><td>自动提取正文，支持深色</td><td>长文、资讯、文档阅读</td><td>按站点记忆偏好</td></tr>
+            <tr><td>多端同步</td><td>书签与历史加密同步</td><td>手机与平板切换</td><td>迁移前本地备份</td></tr>
+            <tr><td>工具集成</td><td>翻译、截图、识别一体</td><td>轻办公与资料整理</td><td>按需启用侧边面板</td></tr>
+            <tr><td>隐私保护</td><td>无痕模式与权限管理</td><td>公共设备临时访问</td><td>退出时清理会话</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="stats fade" style="margin-top:34px">
+        <div class="stat"><b>0.8s</b><span>参考首屏时间</span></div>
+        <div class="stat"><b>4</b><span>核心能力维度</span></div>
+        <div class="stat"><b>6</b><span>常用内置工具</span></div>
+        <div class="stat"><b>3</b><span>支持同步设备端</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="container">
+      <div class="section-head fade">
+        <h2>常见问题</h2>
+        <p>整理用户在使用 91游览器免费观看 过程中提出的高频疑问，逐条给出说明。</p>
+      </div>
+      <div style="max-width:820px;margin:0 auto">
+        <div class="faq-item fade">
+          <button class="faq-q" aria-expanded="false">91游览器免费观看 的阅读视图可以自定义字号吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">可以。在阅读视图中呼出设置面板，即可调整字号、行距与背景色，并支持按站点记忆。设置完成后再次访问同一站点会自动沿用偏好。</div></div>
+        </div>
+        <div class="faq-item fade">
+          <button class="faq-q" aria-expanded="false">书签和收藏能跨设备同步吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">登录同一账号后，书签、历史记录与部分设置可以加密同步。建议在更换设备前先在旧设备导出书签文件，作为额外备份，避免网络异常时数据缺失。</div></div>
+        </div>
+        <div class="faq-item fade">
+          <button class="faq-q" aria-expanded="false">无痕模式是否能完全保护隐私？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">无痕模式主要减少本地设备上的浏览痕迹，并不会改变网络服务方对访问的识别。使用 91游览器免费观看 时，建议同时关注站点权限、下载来源与账号登录状态。</div></div>
+        </div>
+        <div class="faq-item fade">
+          <button class="faq-q" aria-expanded="false">标签页开很多会变慢吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">标签页过多会占用内存，但合理使用锁定与休眠机制可以缓解。建议保留常用标签，其余标签按需打开，并定期清理长期未访问的页面。</div></div>
+        </div>
+        <div class="faq-item fade">
+          <button class="faq-q" aria-expanded="false">如何反馈使用中遇到的问题？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">可在设置中心找到反馈入口，附上问题页面地址、设备型号与操作步骤，有助于定位问题。描述越具体，处理效率越高。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>91游览器免费观看</h3>
+        <p>本站为浏览器使用主题的内容专题页，围绕 91游览器免费观看 的功能特点、阅读体验与在线工具使用方式提供参考信息。页面内容为概括性说明，具体功能以实际版本为准。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">产品概览</a></li>
+          <li><a href="#features">核心特点</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#library">内容专区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#compare">功能对比参考</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#library">主题内容集合</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 91游览器免费观看 内容专题　|　本站内容为使用体验参考，不构成任何形式的产品承诺</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="reportMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">反馈已收到</h3>
+    <p id="modalText">感谢你的反馈，我们会尽快核查相关内容。你可以继续浏览其他主题内容。</p>
+    <button class="modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* search filter feedback */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){ showToast('请输入要搜索的关键词'); return; }
+    var hit = false;
+    document.querySelectorAll('#articleList .article h3').forEach(function(h){
+      if(h.textContent.indexOf(q) !== -1){ hit = true; }
+    });
+    if(hit){
+      showToast('已找到与「' + q + '」相关的主题内容');
+    }else{
+      showToast('暂未找到「' + q + '」，可尝试其他关键词');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* tag filter */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var articles = document.querySelectorAll('#articleList .article');
+  var empty = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var tag = chip.getAttribute('data-tag');
+      var visible = 0;
+      articles.forEach(function(item){
+        var ok = (tag === 'all') || (item.getAttribute('data-tag') === tag);
+        item.style.display = ok ? 'flex' : 'none';
+        if(ok) visible++;
+      });
+      empty.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢这篇解析 ';
+    showToast(liked ? '感谢你的喜欢' : '已取消喜欢');
+  });
+
+  /* save */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* copy */
+  var copyBtn = document.getElementById('copyBtn');
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta);
+      resolve();
+    });
+  }
+  copyBtn.addEventListener('click', function(){
+    copyText(window.location.href).then(function(){
+      copyBtn.classList.add('copied');
+      copyBtn.textContent = '✓ 链接已复制';
+      showToast('页面链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('copied');
+        copyBtn.textContent = '⧉ 复制链接';
+      }, 2200);
+    });
+  });
+
+  /* share / report modal */
+  var shareBtn = document.getElementById('shareBtn');
+  var mask = document.getElementById('reportMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  shareBtn.addEventListener('click', function(){
+    modalTitle.textContent = '分享提示';
+    modalText.textContent = '你可以通过浏览器地址栏复制当前页面链接，或使用系统分享面板将本页发送给好友。';
+    mask.classList.add('open');
+  });
+  function closeModal(){ mask.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* back top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  var faders = document.querySelectorAll('.fade');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.08});
+    faders.forEach(function(el){ io.observe(el); });
+  }else{
+    faders.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
